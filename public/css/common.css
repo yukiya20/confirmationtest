@@ -1,0 +1,137 @@
+/* ========================================
+   基本設定（全ページ共通）
+======================================== */
+:root {
+    --brown-main: #7b6b5b;
+    --brown-light: #bbaea0;
+    --cream-bg: #f8f5f2;
+}
+
+body {
+    font-family: 'Crimson Text', serif;
+    background-color: #ffffff;
+    color: var(--brown-main);
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   共通レイアウト
+======================================== */
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ========================================
+   ヘッダー（ログイン・登録・管理）
+======================================== */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* 右上のリンクボタン（login / register / logout） */
+.header-btn,
+.header-btn:link,
+.header-btn:visited {
+    position: absolute;
+    right: 180px;
+    top: 18px;
+
+    padding: 12px 26px;
+    background-color: #f2f1ef;
+    border: 1px solid #e2d8cf;
+    color: #e2d8cf;
+
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.header-btn:hover {
+    background-color: var(--brown-light);
+    color: #fff;
+}
+
+
+/* ========================================
+   見出し（ページタイトル）
+======================================== */
+h1, h2, h3 {
+    color: var(--brown-main);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 34px;
+    margin: 30px 0 20px;
+}
+
+/* ========================================
+   共通ボタン
+======================================== */
+.btn-main {
+    background-color: var(--brown-main);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-main:hover {
+    background-color: #5f5144;
+}
+
+.btn-sub-common {
+    background-color: var(--brown-light);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.btn-sub-common:hover {
+    background-color: #a89c90;
+}
+
+/* ========================================
+   入力フォーム（input / select / textarea）
+======================================== */
+input,
+select,
+textarea {
+    padding: 10px 12px;
+    border: 1px solid #dcd2c5;
+    border-radius: 4px;
+    font-size: 17px;
+    color: var(--brown-main);
+    background-color: #fff;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+label {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--brown-main);
+}

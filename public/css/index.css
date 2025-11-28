@@ -1,0 +1,276 @@
+/* ----------------------------------------
+   検索フォーム（form に flex を与える）
+---------------------------------------- */
+.search-container,
+.bottom-bar,
+.table-container {
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+.search-container form {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* 名前検索の幅調整 */
+.search-container input[name="keyword"] {
+    width: 320px;
+}
+
+/* 性別 */
+.search-container select[name="gender"] {
+    width: 90px;
+}
+
+/* お問い合わせの種類 */
+.search-container select[name="type"] {
+    width: 200px;
+}
+
+/* 年月日 */
+.search-container input[name="date"] {
+    width: 140px;
+}
+
+/* 名前検索のプレースホルダー文字サイズ調整 */
+.search-container input[name="keyword"]::placeholder {
+    font-size: 14px;
+    color: #bbaea0;
+}
+
+
+/* ----------------------------------------
+   全体を中央にまとめるコンテナ
+---------------------------------------- */
+.center-wrap {
+    width: 75%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+
+.bottom-bar {
+    width: 85%;
+    margin: 15px auto 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.export-btn {
+    padding: 10px 18px;
+}
+
+.export-btn:hover {
+    background-color: #a89c90;
+}
+
+.bottom-bar .pagination {
+    margin: 0;
+}
+
+
+/* ----------------------------------------
+   テーブル
+---------------------------------------- */
+.table-container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+th {
+    background-color: var(--brown-light);
+    color: #fff;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+td {
+    border-bottom: 1px solid #e0d6cb;
+    padding: 14px 12px;
+    font-size: 20px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+tbody tr:hover {
+    background-color: #f2ece6;
+}
+
+/* 詳細ボタン */
+.detail-btn {
+    background-color: #f8f5f2;
+    border: 1px solid #dcd2c5;
+    color: #7b6b5b;
+    padding: 6px 16px;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.detail-btn:hover {
+    background-color: #ebe4dd;
+}
+
+/* ----------------------------------------
+   ページネーション
+---------------------------------------- */
+
+.pagination {
+    text-align: center;
+    margin: 25px 0 40px;
+}
+
+.pagination ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 10px;
+}
+
+.pagination li {
+    display: inline-block;
+}
+
+.pagination .page-link {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+
+    border: 1px solid var(--brown-light);
+    border-radius: 4px;
+    background-color: #fff;
+    color: var(--brown-main);
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* hover 時の色 */
+.pagination .page-link:hover {
+    background-color: #f2ece6;
+}
+
+/* 現在ページ（アクティブ） */
+.pagination .active .page-link {
+    background-color: var(--brown-main);
+    color: #fff;
+    border-color: var(--brown-main);
+}
+
+/* モーダル全体 */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.35);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* コンテンツ部分 */
+.modal-content {
+    background: #fff;
+    padding: 60px 60px;
+    border-radius: 10px;
+    width: 700px;
+    max-height: 180vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    position: relative;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.modal-content h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* ×ボタン（右上） */
+.modal-close-btn-x {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 22px;
+    border: 1px solid #bbaea0;
+    background: #fff;
+    color: #7b6b5b;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+.delete-btn {
+    display: block;
+    margin: 30px auto 0;
+    background-color: #a14c2f;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 項目横並び */
+.modal-row {
+    display: flex;
+    margin: 20px 0;
+    font-size: 17px;
+    color: #7b6b5b;
+}
+
+.modal-row span {
+    font-size: 20px;
+    line-height: 1.8;
+    white-space: normal;
+    word-break: break-word;
+    display: block;
+    max-width: 380px;
+    font-weight: 600;
+}
+
+.modal-row strong {
+    width: 200px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #7b6b5b;
+}
+
+/* 削除ボタン */
+.delete-btn {
+    display: block;
+    margin: 30px auto 0;
+    background-color: #a14c2f;
+    color: #fff;
+    padding: 10px 28px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: #8d3f27;
+}

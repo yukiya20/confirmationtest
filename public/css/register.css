@@ -1,0 +1,151 @@
+body {
+    font-family: 'Crimson Text', serif;
+    background-color: #f3ece5;
+    margin: 0;
+}
+
+/* ヘッダー */
+header {
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 48px;
+    color: #7b6b5b;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Register タイトル */
+h2 {
+    text-align: center;
+    font-size: 40px;
+    color: #7b6b5b;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* 白背景のフォームボックス */
+.register-container {
+    background-color: #fff;
+    width: 600px;
+    margin: 60px auto;
+    padding: 90px 60px;
+    border-radius: 8px;
+    border: 1px solid #dcd2c5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.register-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.register-container form .form-group {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.register-container label {
+    font-size: 30px;
+    font-weight: 700;
+    color: #7b6b5b;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.register-container input[type="text"],
+.register-container input[type="email"],
+.register-container input[type="password"] {
+    width: 90%;
+    max-width: 700px;
+    padding: 16px 14px;
+    background-color: #fafafa;
+    border: 1.5px solid rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    font-size: 18px;
+    color: #7b6b5b;
+}
+
+.register-container form label,
+.register-container form input {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+
+.register-container form > div {
+    width: 80%;
+    margin: 0 auto 20px auto;
+}
+
+
+/* ラベル */
+label {
+    display: block;
+    color: #7b6b5b;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+/* 入力欄 */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px 14px;
+    background-color: #fafafa;
+    border: 1.5px solid rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    font-size: 17px;
+    color: #7b6b5b;
+    display: block;
+}
+
+::placeholder {
+    color: #bbaea0;
+}
+
+/* 登録ボタン（完成形デザイン） */
+.btn-main {
+    display: block;
+    width: 150px;
+    margin: 30px auto 0 auto;
+    padding: 12px 0;
+    background-color: #bbaea0;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #a89c90;
+}
+
+/* エラー */
+.error-message {
+    width: 80%;
+    margin: 6px auto 0 auto;
+    text-align: left;
+    color: #d9534f;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.bg-cream {
+    background-color: var(--cream-bg) !important;
+}

@@ -1,0 +1,145 @@
+/* ================================
+   お問い合わせページレイアウト
+================================ */
+.contact-container {
+    width: 1000px;
+    margin: 0 auto 80px;
+    background-color: #fff;
+    padding: 40px 90px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.07);
+    border-radius: 4px;
+}
+
+/* タイトル Contact */
+.contact-container h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 50px;
+    color: #7b6b5b;
+    letter-spacing: 1px;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 25% 75%;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+
+/* ================================
+   ラベル（左側）
+================================ */
+.form-group label {
+    font-size: 20px;
+    color: #bbaea0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* 必須マーク */
+.required {
+    color: #ff6f61;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+/* ================================
+   入力欄（右側）
+================================ */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    border: 1px solid #e5ded6;
+    border-radius: 3px;
+    background-color: #f9f7f6;
+    color: #bbaea0;
+    box-sizing: border-box;
+}
+
+/* テキストエリア */
+textarea {
+    height: 140px;
+    resize: none;
+}
+
+.wide {
+    width: 100%;
+    max-width: 750px;
+}
+
+::placeholder {
+    color: #d2c6bb;
+}
+
+/* 名前の2つの入力欄 */
+.name-fields {
+    display: flex;
+    gap: 14px;
+}
+
+/* 電話番号 3分割 */
+.tel-fields {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tel-fields input {
+    width: 30%;
+    text-align: center;
+}
+
+/* ラジオボタン */
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.gender-option label {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #7b6b5b;
+    font-weight: 500;
+    gap: 6px;
+}
+
+.gender-options input[type="radio"] {
+    accent-color: var(--brown-main);
+    width: 18px;
+    height: 18px;
+}
+
+/* エラー文 */
+.error {
+    color: #d9544f;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* ================================
+   送信ボタン
+================================ */
+.submit-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btn-main {
+    padding: 12px 40px;
+    font-size: 20px;
+    border-radius: 6px;
+    background-color: #7b6b5b;
+}
+
+.btn-main:hover {
+    background-color: #5f5144;
+}

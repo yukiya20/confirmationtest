@@ -1,0 +1,133 @@
+/* ========================
+   Login Page
+========================= */
+
+body {
+    font-family: 'Crimson Text', serif;
+    background-color: #f3ece5;
+    margin: 0;
+}
+
+/* ------------------------
+   Header
+------------------------- */
+header {
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 60px;
+    color: #8c7b6a;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* 右上の register ボタン（register.css と統一） */
+.header-btn {
+    position: absolute;
+    right: 180px;
+    top: 18px;
+
+    padding: 12px 26px;
+    background-color: #f2f1ef;
+    border: 1px solid #e2d8cf;
+    color: #a6937e;
+
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.header-btn:hover {
+    background-color: #bbaea0;
+    color: #fff;
+}
+
+/* ------------------------
+   Title
+------------------------- */
+h2 {
+    text-align: center;
+    font-size: 40px;
+    color: #7b6b5b;
+    margin-top: 40px;
+}
+
+/* ------------------------
+   Container（register と統一）
+------------------------- */
+.login-container {
+    background-color: #fff;
+    width: 600px;
+    margin: 40px auto 120px;
+    padding: 60px 70px;
+    border-radius: 8px;
+    border: 1px solid #dcd2c5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* ------------------------
+   Labels
+------------------------- */
+.login-label {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #7b6b5b;
+    text-align: left;
+    width: 65%;
+}
+
+/* ------------------------
+   Input Fields
+------------------------- */
+input[type="email"],
+input[type="password"] {
+    width: 80%;
+    padding: 15px 14px;
+    background-color: #fafafa;
+    border: 1.5px solid #dcd2c5;
+    border-radius: 4px;
+    color: #7b6b5b;
+    font-size: 17px;
+    margin: 0 auto;
+}
+
+::placeholder {
+    color: #bbaea0;
+}
+
+/* ------------------------
+   Error Message
+------------------------- */
+.error-message {
+    color: #d9534f;
+    font-size: 16px;
+    margin-top: 6px;
+    margin-left: 90px;
+    font-weight: 500;
+}
+
+/* ------------------------
+   Button (btn-main を使う)
+------------------------- */
+.btn-main {
+    display: block;
+    margin: 35px auto 0 auto;
+    padding: 12px 50px;
+    font-size: 16px;
+}
+
+/* ------------------------
+   Form Group
+------------------------- */
+.form-group {
+    margin-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
